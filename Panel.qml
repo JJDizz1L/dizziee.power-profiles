@@ -109,7 +109,7 @@ Panel {
     if (!clean || clean.charAt(0) === "-" || actionProc.running) return
     if (profiles.indexOf(clean) === -1) return
     pokeIdle()
-    actionProc.command = ["powerprofilesctl", "set", clean]
+    actionProc.command = ["omarchy-powerprofiles-set", "autodetect", clean]
     actionProc.running = true
   }
 
